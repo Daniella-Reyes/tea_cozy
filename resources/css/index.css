@@ -1,0 +1,144 @@
+body { 
+    margin: 0; 
+    padding-top: 70px;
+}
+
+
+html{
+    font-family: Helvetica;
+    background-color: black;
+    color: seashell;
+    font-size: 22px;
+    opacity: 0.9;
+    scroll-behavior: smooth;
+}
+
+header{
+    position: fixed;
+    border-bottom: 1px solid seashell;
+    top: 0; left: 0; right: 0;  
+    z-index: 1000; 
+    background: #000;  
+    height: 69px;
+    width: 100%;
+}
+
+.inner-header{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 100%;
+    margin: 0 auto;
+    max-width: 1300px;
+    padding: 0 24px; 
+}
+
+header .logo{
+    height: 50px;
+    display: block;
+    padding-top: 9px;
+    padding-left: 10px;
+}
+nav{
+    display: flex;
+    gap: 20px;
+}
+
+#mission{
+    background-image: url(../image/img-mission-background.jpg);
+    background-size:cover;
+    min-height: 700px;
+    width: 1200px;
+    background-position: center;
+    background-repeat: no-repeat;
+    margin: 0 auto;
+    place-items: center;
+    display: flex;
+}
+
+.mission_content{
+    text-align: center;
+    margin: 0 auto;
+    align-items: center;
+    background-color: black;
+    width: 1200px
+}
+
+.product_title{
+   text-align: center;
+}
+.products{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 25px;
+    text-align: center;
+}
+
+.products .rowone, 
+.products .rowtwo{
+    display: flex;
+    gap: 25px;
+}
+
+
+#featured_tea .products img{
+    height: 200px;
+    width: 300px;
+}
+.products h2{
+    padding-top: 10px;
+}
+
+#locations {
+    background-image: url("../image/img-locations-background.jpg");
+    background-size: cover;
+    background-position: center;  
+    background-repeat: no-repeat;
+    height: 500px;
+    width: 1200px;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+#locations h2{
+    text-align: center;
+    padding-top: 50px;
+    margin: 0 auto;
+}
+
+.landmark_container{
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    gap: 40px;
+    height: 500px;
+}
+
+.landmark {
+    width: 300px;
+    height: auto;
+    background-color: black;
+    opacity: 1;
+    text-align: center;
+    margin: 0;
+}
+
+.landmark h3, p{
+    line-height: 1.8;
+}
+
+footer {
+    text-align: center;
+}
+
+
+footer .copyright{
+    text-align: left;
+    padding-left: 20px;
+    margin-top: 20px;
+}
